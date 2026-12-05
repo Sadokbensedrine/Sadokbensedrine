@@ -8,8 +8,8 @@ Mechatronics Engineering Student — CAD Modeling, Embedded Systems & Software D
 ### ⚙️ SolidWorks
 | Exercise | Focus & Features Practiced | Files |
 | :--- | :--- | :--- |
-| **[Exercise 01 — Mechanical Part](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Exercise-01)** | Sketching, extrusions, fillets, and chamfers | `.SLDPRT` `.STL` |
-| **[Exercise 02 — Assembly & Mates](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Exercise-02)** | Multi-part constraints and 2D technical drawing | `.SLDASM` `.SLDDRW` |
+| **[Hydraulic Cylinder Half](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Hydraulic%20Cylinder%20Half)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
+
 
 ### 🛠️ Creo Parametric
 | Exercise | Focus & Features Practiced | Files |
