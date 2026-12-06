@@ -10,6 +10,8 @@ Mechatronics Engineering Student — CAD Modeling, Embedded Systems & Software D
 | :--- | :--- | :--- |
 | **[Hydraulic Cylinder Half](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Hydraulic%20Cylinder%20Half)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
 | **[Pulley Wheel](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Pulley%20wheel)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
+| **[Slotted Bracket](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/slotted%20bracket)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
+| **[Chain Link Assembly](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/chain%20link%20Assembly)** | 3D part modeling and multi-format CAD export | `.SLDASM` `.STEP` |
 
 
 ### 🛠️ Creo Parametric
