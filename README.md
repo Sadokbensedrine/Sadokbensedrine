@@ -8,10 +8,7 @@ Mechatronics Engineering Student — CAD Modeling, Embedded Systems & Software D
 ### ⚙️ SolidWorks
 | Exercise | Focus & Features Practiced | Files |
 | :--- | :--- | :--- |
-| **[Hydraulic Cylinder Half](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Hydraulic%20Cylinder%20Half)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
-| **[Pulley Wheel](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/Pulley%20wheel)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
-| **[Slotted Bracket](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/slotted%20bracket)** | 3D part modeling and multi-format CAD export | `.SLDPRT` `.STEP` `.STL` |
-| **[Chain Link Assembly](https://github.com/Sadokbensedrine/solidworks-exercises/tree/main/chain%20link%20Assembly)** | 3D part modeling and multi-format CAD export | `.SLDASM` `.STEP` |
+**[solidworks-exercises](https://github.com/Sadokbensedrine/solidworks-exercises)** — 3D modeling, mechanical assemblies, and multi-format CAD exports (`.SLDPRT`, `.SLDASM`, `.STEP`, `.STL`).
 
 
 ### 🛠️ Creo Parametric
