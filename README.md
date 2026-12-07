@@ -8,7 +8,8 @@ Mechatronics Engineering Student — CAD Modeling, Embedded Systems & Software D
 ### ⚙️ SolidWorks
 | Exercise | Focus & Features Practiced | Files |
 | :--- | :--- | :--- |
-**[solidworks-exercises](https://github.com/Sadokbensedrine/solidworks-exercises)** — 3D modeling, mechanical assemblies, and multi-format CAD exports (`.SLDPRT`, `.SLDASM`, `.STEP`, `.STL`).
+### ⚙️ SolidWorks
+* **[solidworks-exercises](https://github.com/Sadokbensedrine/solidworks-exercises)** — 3D modeling, mechanical assemblies, and multi-format CAD exports (`.SLDPRT`, `.SLDASM`, `.STEP`, `.STL`).
 
 
 ### 🛠️ Creo Parametric
