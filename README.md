@@ -6,7 +6,7 @@ Mechatronics Engineering Student — CAD Modeling, Embedded Systems & Software D
 ## Practice Exercises & Technical Labs
 
 ### ⚙️ SolidWorks
-* **[solidworks-exercises](https://github.com/Sadokbensedrine/solidworks-exercises)** — 3D modeling, mechanical assemblies, and multi-format CAD exports (`.SLDPRT`, `.SLDASM`, `.STEP`, `.STL`).
+* **[prepare_for_CSWA_certification](https://github.com/Sadokbensedrine/solidworks-exercises)** — 3D modeling, mechanical assemblies, and multi-format CAD exports (`.SLDPRT`, `.SLDASM`, `.STEP`, `.STL`).
 
 
 ### 🛠️ Creo Parametric
